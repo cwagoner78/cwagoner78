@@ -9,7 +9,7 @@ I build audio tools and design sound for games. I work in Unreal Engine and Wwis
 ## Selected work
 
 **[Rook EQ](https://github.com/cwagoner78/RookEQ)** · C++20, JUCE, VST3<br>
-I built a free 12-band dynamic equalizer for Windows. [Hear a ringing snare before and after EQ](https://raw.githubusercontent.com/cwagoner78/RookEQ/main/assets/rook-eq-ab.mp3) or [see how I tested automation across different buffer sizes](https://github.com/cwagoner78/RookEQ/blob/main/docs/engineering.md).
+I built a free 12-band dynamic equalizer for Windows. [See how I tested automation across different buffer sizes](https://github.com/cwagoner78/RookEQ/blob/main/docs/engineering.md).
 
 **[Kristala](https://clintwagoner.com/games.html)** · Unreal Engine 5, Wwise<br>
 I worked as a technical sound designer on [Astral Clocktower Studios’ action RPG](https://store.steampowered.com/app/1206410/Kristala/), creating sounds and implementing them in the game. I also edited the official trailer.
