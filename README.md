@@ -11,6 +11,9 @@ I build audio tools and design sound for games. I work in Unreal Engine and Wwis
 **[Rook EQ](https://github.com/cwagoner78/RookEQ)** · C++20, JUCE, VST3<br>
 I built a free 12-band dynamic equalizer for Windows. [See how I tested automation across different buffer sizes](https://github.com/cwagoner78/RookEQ/blob/main/docs/engineering.md).
 
+**[Sound Nerds](https://github.com/cwagoner78/SoundNerds-Search)** · JavaScript, Python, SQLite<br>
+I built a [free audio job board](https://soundnerds.io/) with Discord alerts. [See how I tested location and pay filters across 256 cases](https://github.com/cwagoner78/SoundNerds-Search/blob/main/docs/engineering.md).
+
 **[Kristala](https://clintwagoner.com/games.html)** · Unreal Engine 5, Wwise<br>
 I worked as a technical sound designer on [Astral Clocktower Studios’ action RPG](https://store.steampowered.com/app/1206410/Kristala/), creating sounds and implementing them in the game. I also edited the official trailer.
 
@@ -20,5 +23,4 @@ I designed and programmed a short platformer where players can place their own r
 ## More tools I’m building
 
 - **Sound Organizer** · A C# desktop app that suggests names for audio files using filename clues and signal analysis. Sound editors can audition each file and correct a suggestion before renaming a batch.
-- **Sound Nerd** · A Python and SQLite service that checks audio job listings against their original sources and tracks openings for a Discord community.
 - **Rook Harness** · A Rust and TypeScript desktop app for running a local language model, reviewing file changes and checking the results.
