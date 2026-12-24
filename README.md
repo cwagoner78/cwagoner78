@@ -9,7 +9,7 @@ I build audio tools and design sound for games. I work in Unreal Engine and Wwis
 ## Selected work
 
 **[Rook EQ](https://github.com/cwagoner78/RookEQ)** · C++20, JUCE, VST3<br>
-I built a free 12-band dynamic equalizer for Windows. [See how I tested automation across different buffer sizes](https://github.com/cwagoner78/RookEQ/blob/main/docs/engineering.md).
+I built a free 12-band dynamic equalizer for Windows with optional linear-phase processing. In [version 1.4.0](https://github.com/cwagoner78/RookEQ/releases/tag/v1.4.0), I added three Soft Saturation styles and digital peak readouts for the input and output. [See how I tested automation across different buffer sizes](https://github.com/cwagoner78/RookEQ/blob/main/docs/engineering.md).
 
 **[Sound Nerds](https://github.com/cwagoner78/SoundNerds-Search)** · JavaScript, Python, SQLite<br>
 I built a [free audio job board](https://soundnerds.io/) with Discord alerts. [See how I tested location and pay filters across 256 cases](https://github.com/cwagoner78/SoundNerds-Search/blob/main/docs/engineering.md).
