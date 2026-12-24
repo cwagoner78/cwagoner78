@@ -14,6 +14,9 @@ I built a free 12-band dynamic equalizer for Windows with optional linear-phase 
 **[Sound Nerds](https://github.com/cwagoner78/SoundNerds-Search)** · JavaScript, Python, SQLite<br>
 I built a [free audio job board](https://soundnerds.io/) with Discord alerts. [See how I tested location and pay filters across 256 cases](https://github.com/cwagoner78/SoundNerds-Search/blob/main/docs/engineering.md).
 
+**[clintwagoner.com](https://github.com/cwagoner78/clintwagoner.com-showcase)** · JavaScript, Eleventy<br>
+I built [my portfolio](https://clintwagoner.com/) around Kest, a pixel-art guide who [follows you down the page](https://github.com/cwagoner78/clintwagoner.com-showcase/blob/main/docs/engineering.md). Sunward, my browser game about adaptive audio, is coming to the site soon.
+
 **[Kristala](https://clintwagoner.com/games.html)** · Unreal Engine 5, Wwise<br>
 I worked as a technical sound designer on [Astral Clocktower Studios’ action RPG](https://store.steampowered.com/app/1206410/Kristala/), creating sounds and implementing them in the game. I also edited the official trailer.
 
